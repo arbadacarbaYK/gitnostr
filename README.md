@@ -4,7 +4,7 @@
 
 **Components:** `git-nostr-bridge` · `git-nostr-ssh` · `git-nostr-db` · `git-nostr-cli` (`gn`)
 
-**Docs hub:** [gittr-docu](https://3un05jr4dnwh6njreq6uhzgv67st83jxi5lnpsbf8y3dkdq1qkgittr-docu.pages.gittr.space/) — what gittr is and the clickable platform map. This repo is the git bridge, not the website.
+**Docs hub:** [gittr-docu](https://3un05jr4dnwh6njreq6uhzgv67st83jxi5lnpsbf8y3dkdq1qkgittr-docu.pages.gittr.space/) — what gittr is and the clickable platform map. This repo is the git bridge, not the website. Run it yourself and name that host in gittr **Settings → Relays**. The next push lists it first.
 
 **This repo’s Page:** root [`index.html`](./index.html) (same visual language as the hub). After **Push Manifest**, save site name `gitnostr`.
 
