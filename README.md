@@ -1,5 +1,7 @@
 # gitnostr
 
+**Moved.** The public bridge continues as [gittr-git-bridge on GitHub](https://github.com/arbadacarbaYK/gittr-git-bridge) and [gittr-git-bridge on gittr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge). This page stays so old links still open. The server program is still `git-nostr-bridge` on `git.gittr.space`.
+
 **Git bridge to Nostr** for [gittr](https://gittr.space). Same codebase as **[arbadacarbaYK/gitnostr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gitnostr?branch=main)** on gittr.
 
 **Components:** `git-nostr-bridge` · `git-nostr-ssh` · `git-nostr-db` · `git-nostr-cli` (`gn`)
